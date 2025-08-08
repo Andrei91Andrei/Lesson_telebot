@@ -31,5 +31,5 @@ def get_all_clients():
         return users
 
 
-create_users_table()
+# create_users_table()
 print(get_all_clients())
